@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simon Says Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Title -->
+  <header>
+    <h1>🎮 Simon Says</h1>
+  </header>
+
+  <!-- Game Controls -->
+  <section class="controls">
+    <button id="start">▶ Start Game</button>
+    <button id="reset">🔄 Reset Game</button>
+    <button id="replay">🔁 Replay Pattern</button>
+
+    <label for="difficulty">Difficulty:</label>
+    <select id="difficulty">
+      <option value="4">Easy</option>
+      <option value="6" selected>Medium</option>
+      <option value="8">Hard</option>
+    </select>
+  </section>
+
+  <!-- Game Stats -->
+  <section class="stats">
+    <p>⭐ Score: <span id="score">0</span></p>
+    <p>🏆 High Score: <span id="highScore">0</span></p>
+    <p>❤️ Lives: <span id="lives">3</span></p>
+  </section>
+
+  <!-- Game Board -->
+  <main class="maincontainer">
+    <button class="colorBtn" id="r" aria-label="Red button"></button>
+    <button class="colorBtn" id="g" aria-label="Green button"></button>
+    <button class="colorBtn" id="b" aria-label="Blue button"></button>
+    <button class="colorBtn" id="y" aria-label="Yellow button"></button>
+  </main>
+
+  <!-- Status Message -->
+  <footer>
+    <h2 id="statusMsg"></h2>
+  </footer>
+
+  <!-- Script -->
+  <script src="work.js"></script>
+</body>
+</html>

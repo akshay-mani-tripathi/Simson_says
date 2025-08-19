@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+}
+
+h1 {
+  margin-bottom: 10px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px #fff; }
+  to   { text-shadow: 0 0 20px #00e6e6; }
+}
+
+.controls {
+  margin: 10px 0;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  margin: 5px;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(255,255,255,0.6);
+}
+
+#start { background: #ff5722; color: white; font-weight: bold; }
+#reset { background: #e91e63; color: white; }
+#replay { background: #3f51b5; color: white; }
+#difficulty {
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.stats {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.maincontainer {
+  display: grid;
+  grid-template-columns: repeat(2, 120px);
+  grid-gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.colorBtn {
+  height: 120px;
+  width: 120px;
+  border-radius: 20%;
+  transition: 0.3s;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+
+#r { background-color: red; }
+#g { background-color: green; }
+#b { background-color: blue; }
+#y { background-color: yellow; }
+
+.colorBtn.active {
+  filter: brightness(160%);
+  box-shadow: 0 0 25px white;
+}
+
+.colorBtn:active {
+  transform: scale(0.95);
+}
+
+#statusMsg {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  transition: color 0.3s, transform 0.3s;
+}
+
+#statusMsg.win { color: #4caf50; transform: scale(1.1); }
+#statusMsg.lose { color: #f44336; transform: scale(1.1); }
